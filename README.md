@@ -17,7 +17,7 @@ To prevent credential leakage in version control, all deployment targets, networ
 
 ### 1. Local Configuration
 
-Environment variables are maintained in a local, untracked `.env` file at the root of the project workspace:
+Environment variables are maintained in a local, untracked `.env` file at the root of the project workspace:.
 
 ```ini
 WIFI_SSID="Network_SSID"
