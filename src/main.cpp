@@ -24,8 +24,8 @@ const char *ota_user = MQTT_USER;
 const char *ota_pass = MQTT_PASS;
 
 const int mqtt_port = 1883;
-const char *ntfy_url = "https://ntfy.saransh.qzz.io/PC-ON";
-const char *manifest_url = "https://esp.saransh.qzz.io/firmware.json";
+const char *ntfy_url = "https://ntfy.saransh.dpdns.org/PC-ON";
+const char *manifest_url = "https://esp.saransh.dpdns.org/firmware.json";
 
 unsigned long lastOTACheck = 0;
 const unsigned long OTA_CHECK_INTERVAL = 3600000; // 1 hour
